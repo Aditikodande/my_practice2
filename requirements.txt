@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+mongoengine
+pymongo
+pydantic
+email-validator
+python-dotenv
+faker
+xlsxwriter
